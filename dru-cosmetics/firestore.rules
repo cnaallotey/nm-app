@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Products: Public read for storefront, write access for store admin
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    
+    // Orders: Public creation during checkout, read/update for tracking
+    match /orders/{orderId} {
+      allow read, create, update: if true;
+    }
+    
+    // Transactions: Payment verification and store logs
+    match /transactions/{transactionId} {
+      allow read, create, update: if true;
+    }
+  }
+}

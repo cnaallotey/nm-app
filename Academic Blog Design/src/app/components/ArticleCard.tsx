@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CitationButton } from './CitationButton';
@@ -60,12 +62,6 @@ export function ArticleCard({
             {title}
           </h2>
           <div className="space-y-1">
-            {/* <div
-              className="text-[15px]"
-              style={{ fontFamily: 'var(--font-body)' }}
-            >
-              {author}, {credentials}
-            </div> */}
             {journalName && (
               <div
                 className="uppercase tracking-[0.12em] opacity-50 text-[11px]"
