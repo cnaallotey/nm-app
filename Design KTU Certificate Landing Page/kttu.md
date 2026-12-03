@@ -1,17 +1,17 @@
 🎓 **Apply for Your KTU Certificate**  
- Our university partner, Koforidua Technical University (KTU) — a respected public university in Ghana — is offering official certificates for the May/June 2026 Cohort.
+ Our university partner, Koforidua Technical University (KTU) — a respected public university in Ghana — is offering official certificates for the October 2026 Cohort.
 
 **Certificate Fee:** ₵200
 
 **Initial Deposit (Founder’s Reward):**  
- Pay at least ₵70 per certificate by 14th August, 2026 and get a ₵30 discount on first come, first served or pay ₵100 per certificate (no discount) if you pay after 14th August, 2026, 8PM GMT and pay the remaining 1 month to course end date.
+ Pay at least ₵70 per certificate by 18th December, 2026 and get a ₵30 discount on first come, first served or pay ₵100 per certificate (no discount) if you pay after 18th December, 2026, 8PM GMT and pay the remaining 1 month to course end date.
 
 **Application Link: [ktu-cert.thriveafrica.co](http://ktu-cert.thriveafrica.co)** 
 
 All students will still receive the free Non-Accredited Thrive Africa Digital Certificate & Transcript, but the KTU certificate is optional for those who want an official, university-backed credential that opens doors.
 
 🌟 **Founder’s Reward**  
- Pay ₵70 per certificate by 14th August, 2026 and enjoy a ₵30 discount first come, first served
+ Pay ₵70 per certificate by 18th December, 2026 and enjoy a ₵30 discount first come, first served
 
 ---
 
@@ -124,11 +124,11 @@ Certificate in AI-Powered Software Product Design & Development (if you enrolled
 
 🗓️ **Deadlines & Payments**
 
-* **Initial Deposit to enjoy GHS30 discount:** ₵70 per certificate by 14th August, 2026
+* **Initial Deposit to enjoy GHS30 discount:** ₵70 per certificate by 18th December, 2026
 
-* **Deadline for initial deposit (No Discount):** ₵100 per certificate after 14th August, 2026 (no discount, but no penalty)
+* **Deadline for initial deposit (No Discount):** ₵100 per certificate after 18th December, 2026 (no discount, but no penalty)
 
-* **Late Fee:** ₵100 per certificate (Total becomes ₵300 per certificate if you pay after 14th August, 2026\)
+* **Late Fee:** ₵100 per certificate (Total becomes ₵300 per certificate if you pay after 18th December, 2026\)
 
 * **Total Fee:** ₵200 per certificate (₵170 per certificate if you qualify for GHS30 discount)
 
@@ -158,7 +158,7 @@ Certificate in AI-Powered Software Product Design & Development (if you enrolled
 KTU Certificate (₵200): Hardcopy, official university certificate, valuable for jobs, unlocking free funding, support, and visa for study abroad, and professional recognition.
 
 **Q: Can I pay in parts?**  
- Yes. Pay ₵70 by 14th August 2026 and enjoy ₵30 discount on first come, first served, or ₵100 after 14th August 2026 (no discount, no penalty). Then clear the remaining balance one month before class ends.
+ Yes. Pay ₵70 by 18th December 2026 and enjoy ₵30 discount on first come, first served, or ₵100 after 18th December 2026 (no discount, no penalty). Then clear the remaining balance one month before class ends.
 
 **Q: When will I get my KTU certificate?**  
  Within 1 month after your program ends.

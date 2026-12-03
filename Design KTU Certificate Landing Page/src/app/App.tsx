@@ -14,7 +14,7 @@ export default function App() {
     },
     {
       question: "Can I pay in parts?",
-      answer: "Yes. Pay ₵70 by 14th August 2026 and enjoy ₵30 discount on first come, first served, or ₵100 after 14th August 2026 (no discount, no penalty). Then clear the remaining balance one month before class ends."
+      answer: "Yes. Pay ₵70 by 18th December 2026 and enjoy ₵30 discount on first come, first served, or ₵100 after 18th December 2026 (no discount, no penalty). Then clear the remaining balance one month before class ends."
     },
     {
       question: "When will I get my KTU certificate?",
@@ -49,12 +49,12 @@ export default function App() {
             "Certificate in Cloud Computing (AWS)",
             "Certificate in Cybersecurity (CC-ComPTIA Security+)",
             "Certificate in Generative AI & Advanced Prompt Engineering",
-            "Certificate in Graphic Design",
-            "Certificate in Social Media Marketing & Advertising",
-            "Certificate in Digital Advertising & Campaign Planning",
-            "Certificate in Website Development with Wordpress and SEO",
-            "Certificate in UX/UI Design",
-            "Certificate in Front-End Software Engineering"
+            // "Certificate in Graphic Design",
+            // "Certificate in Social Media Marketing & Advertising",
+            // "Certificate in Digital Advertising & Campaign Planning",
+            // "Certificate in Website Development with Wordpress and SEO",
+            // "Certificate in UX/UI Design",
+            // "Certificate in Front-End Software Engineering"
           ].map((title, idx) => (
             <div key={idx} className="bg-white border border-gray-200 rounded-xl p-5 hover:bg-pink-50 transition-colors">
               <div className="flex items-start gap-3">
@@ -88,9 +88,9 @@ export default function App() {
             { title: "Certificate in AI Engineering", combo: "if you enrolled in both Machine Learning & AI and Cloud Computing Course" },
             { title: "Certificate in Applied AI & Machine Learning", combo: "if you enrolled in both Machine Learning & AI Course & Generative AI Course" },
             { title: "Certificate in Applied AI Engineering", combo: "if you enrolled in both Machine Learning & AI Course, Cloud Computing Course & Generative AI Course" },
-            { title: "Certificate in Digital Marketing", combo: "if you enrolled in both Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress" },
-            { title: "Certificate in Digital Marketing & Data Analytics", combo: "if you enrolled in both Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics" },
-            { title: "Certificate in Software Product Design & Development", combo: "if you enrolled in both UX/UI Design & Front-End Software Engineering" }
+            // { title: "Certificate in Digital Marketing", combo: "if you enrolled in both Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress" },
+            // { title: "Certificate in Digital Marketing & Data Analytics", combo: "if you enrolled in both Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics" },
+            // { title: "Certificate in Software Product Design & Development", combo: "if you enrolled in both UX/UI Design & Front-End Software Engineering" }
           ].map((item, idx) => (
             <div key={idx} className="bg-white border border-gray-200 rounded-xl p-5 hover:bg-pink-50 transition-colors relative">
               <span className="absolute top-3 right-3 bg-pink-100 text-pink-600 px-2 py-1 rounded-full" style={{ fontSize: '11px' }}>
@@ -127,15 +127,15 @@ export default function App() {
             { title: "Certificate in AI-Powered Data Science", combo: "if you enrolled in both Data Science & Analytics, Machine Learning & AI & Generative AI & Advanced Prompt Engineering" },
             { title: "Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS Certified)", combo: "if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering" },
             { title: "Certificate in AI-Powered Data Engineering", combo: "if you enrolled in both Data Analytics, Cloud Computing & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Graphic Design", combo: "if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Website Development with Wordpress", combo: "if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered UX/UI Design", combo: "if you enrolled in both UX/UI Design & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Front-End Software Engineering", combo: "if you enrolled in both Front-End Software Engineering & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Social Media Marketing & Advertising", combo: "if you enrolled in both Social Media Marketing & Advertising & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Digital Advertising & Campaign Planning", combo: "if you enrolled in both Digital Advertising & Campaign Planning & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Digital Marketing", combo: "if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress" },
-            { title: "Certificate in AI-Powered Digital Marketing & Data Analytics", combo: "if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics" },
-            { title: "Certificate in AI-Powered Software Product Design & Development", combo: "if you enrolled in both Generative AI, UX/UI Design & Front-End Software Engineering" }
+            // { title: "Certificate in AI-Powered Graphic Design", combo: "if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered Website Development with Wordpress", combo: "if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered UX/UI Design", combo: "if you enrolled in both UX/UI Design & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered Front-End Software Engineering", combo: "if you enrolled in both Front-End Software Engineering & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered Social Media Marketing & Advertising", combo: "if you enrolled in both Social Media Marketing & Advertising & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered Digital Advertising & Campaign Planning", combo: "if you enrolled in both Digital Advertising & Campaign Planning & Generative AI & Advanced Prompt Engineering" },
+            // { title: "Certificate in AI-Powered Digital Marketing", combo: "if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress" },
+            // { title: "Certificate in AI-Powered Digital Marketing & Data Analytics", combo: "if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics" },
+            // { title: "Certificate in AI-Powered Software Product Design & Development", combo: "if you enrolled in both Generative AI, UX/UI Design & Front-End Software Engineering" }
           ].map(({ title, combo }, idx) => (
             <div key={idx} className="bg-white border border-gray-200 rounded-xl p-5 hover:bg-pink-50 transition-colors relative">
               <span className="absolute top-3 right-3 text-pink-500" style={{ fontSize: '16px' }}>✦</span>
@@ -179,13 +179,13 @@ export default function App() {
                 </span>
               </div>
               <div className="inline-block bg-pink-100 text-pink-600 px-4 py-2 rounded-full mb-6" style={{ fontSize: '13px' }}>
-                May/June 2026 Cohort • Now Open
+                October 2026 Cohort • Now Open
               </div>
               <h1 className="text-[#1a1a1a] mb-4 text-[32px] sm:text-[40px] md:text-[48px] font-bold leading-tight">
                 Earn Your Official KTU University Certificate
               </h1>
               <p className="text-gray-600 mb-8 text-base sm:text-lg leading-relaxed">
-                Our university partner, Koforidua Technical University (KTU) — a respected public university in Ghana — is offering official certificates for the May/June 2026 Cohort. Earn a hardcopy, accredited certificate recognized for jobs, study abroad funding, and professional credibility.
+                Our university partner, Koforidua Technical University (KTU) — a respected public university in Ghana — is offering official certificates for the October 2026 Cohort. Earn a hardcopy, accredited certificate recognized for jobs, study abroad funding, and professional credibility.
               </p>
               <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mb-6">
                 <button onClick={() => scrollTo('reserve')} className="bg-pink-600 text-white px-6 sm:px-7 py-3 rounded-lg hover:bg-pink-700 transition-colors text-[15px] sm:text-base">
@@ -236,7 +236,7 @@ export default function App() {
               </p>
               <p className="mb-2" style={{ fontSize: '32px', fontWeight: 700 }}>₵170</p>
               <p className="text-pink-100 mb-3" style={{ fontSize: '13px' }}>
-                Save ₵30 — Pay ₵70 deposit by 14th August 2026
+                Save ₵30 — Pay ₵70 deposit by 18th December 2026
               </p>
               <span className="inline-block bg-pink-500 text-white px-3 py-1 rounded-md" style={{ fontSize: '11px' }}>
                 First come, first served
@@ -248,7 +248,7 @@ export default function App() {
               </p>
               <p className="mb-2" style={{ fontSize: '32px', fontWeight: 700 }}>₵200</p>
               <p className="text-pink-100 mb-3" style={{ fontSize: '13px' }}>
-                ₵100 deposit after 14th August 2026 (no discount)
+                No discount and price move to GHS200 per cert after 18th December, 2026
               </p>
               <span className="inline-block bg-pink-500 text-white px-3 py-1 rounded-md" style={{ fontSize: '11px' }}>
                 No discount
@@ -256,7 +256,7 @@ export default function App() {
             </div>
             <div className="text-center px-4 py-8 md:pt-0 first:pt-0">
               <p className="text-pink-500 uppercase mb-2 flex items-center justify-center gap-1" style={{ fontSize: '12px', letterSpacing: '0.05em' }}>
-                <span>⚠</span> AFTER 14TH AUGUST
+                <span>⚠</span> AFTER 5th February, 2027
               </p>
               <p className="mb-2" style={{ fontSize: '32px', fontWeight: 700 }}>₵300</p>
               <p className="text-pink-100 mb-3" style={{ fontSize: '13px' }}>
@@ -336,7 +336,7 @@ export default function App() {
               <div>
                 <p className="text-[#1a1a1a] font-semibold mb-1" style={{ fontSize: '14px' }}>Limited-Time Promotional Offer</p>
                 <p className="text-gray-600" style={{ fontSize: '13px', lineHeight: '1.6' }}>
-                  Register for all the certificates you have earned and maximise the value of your learning experience. Prices shown reflect the Founder's Reward (pay by 14th August 2026).
+                  Register for all the certificates you have earned and maximise the value of your learning experience. Prices shown reflect the Founder's Reward (pay by 18th December 2026).
                 </p>
               </div>
             </div>
@@ -487,7 +487,7 @@ export default function App() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 relative">
               {[
                 { title: "Choose Your Certificate", desc: "Select from individual, bundle, or AI-powered titles." },
-                { title: "Pay ₵70 Deposit", desc: "By 14th August 2026 for ₵30 discount. After that, pay ₵100 (no discount)." },
+                { title: "Pay ₵70 Deposit", desc: "By 18th December 2026 for ₵30 discount. After that, pay ₵100 (no discount)." },
                 { title: "Complete Your Course", desc: "Continue your studies. Certificate is being prepared." },
                 { title: "Receive Your Certificate", desc: "Hardcopy issued within 1 month of program completion." }
               ].map((step, idx) => (
@@ -666,13 +666,13 @@ export default function App() {
             Secure Your Official KTU Certificate Today
           </h2>
           <p className="text-gray-400 mb-8 text-[15px] sm:text-base">
-            Take advantage of the Founder's Reward — pay ₵70 by 14th August 2026 and save ₵30. Don't miss out!
+            Take advantage of the Founder's Reward — pay ₵70 by 18th December 2026 and save ₵30. Don't miss out!
           </p>
           <button onClick={() => scrollTo('reserve')} className="bg-pink-600 text-white px-8 sm:px-10 py-4 rounded-lg hover:bg-pink-700 transition-colors mb-4 w-full sm:w-auto text-[15px] sm:text-base" style={{ fontWeight: 600 }}>
             Reserve My Certificate Now →
           </button>
           <p className="text-gray-500" style={{ fontSize: '13px' }}>
-            Questions? WhatsApp us: 0552133389, 0593106954, 0538415157 or 0264861897
+            Need help? Call: 0248113388 - 0593106954 - 0538415157 - 0264861897
           </p>
         </div>
       </section>
@@ -696,9 +696,9 @@ export default function App() {
               </ul>
             </div>
             <div>
-              <h4 className="text-white mb-3" style={{ fontSize: '14px', fontWeight: 600 }}>Contact (WhatsApp)</h4>
+              <h4 className="text-white mb-3" style={{ fontSize: '14px', fontWeight: 600 }}>Contact (Call Us)</h4>
               <ul className="space-y-2" style={{ fontSize: '13px' }}>
-                <li>0552133389</li>
+                <li>0248113388</li>
                 <li>0593106954</li>
                 <li>0538415157</li>
                 <li>0264861897</li>

@@ -6,12 +6,12 @@ const courses = [
   'Cloud Computing (AWS)',
   'Cybersecurity (CC-ComPTIA Security+)',
   'Generative AI & Advanced Prompt Engineering',
-  'Graphic Design',
-  'Social Media Marketing & Advertising',
-  'Digital Advertising & Campaign Planning',
-  'Website Development with Wordpress and SEO',
-  'UX/UI Design',
-  'Front-End Software Engineering',
+//  'Graphic Design',
+//  'Social Media Marketing & Advertising',
+//  'Digital Advertising & Campaign Planning',
+//  'Website Development with Wordpress and SEO',
+//  'UX/UI Design',
+//  'Front-End Software Engineering',
 ];
 
 const certificateTitles = [
@@ -21,12 +21,12 @@ const certificateTitles = [
   { value: 'cloud', label: 'Certificate in Cloud Computing (AWS)', criteria: 'Individual course certificate' },
   { value: 'cybersecurity', label: 'Certificate in Cybersecurity (CC-ComPTIA Security+)', criteria: 'Individual course certificate' },
   { value: 'gen-ai', label: 'Certificate in Generative AI & Advanced Prompt Engineering', criteria: 'Individual course certificate' },
-  { value: 'graphic-design', label: 'Certificate in Graphic Design', criteria: 'Individual course certificate' },
-  { value: 'social-media', label: 'Certificate in Social Media Marketing & Advertising', criteria: 'Individual course certificate' },
-  { value: 'digital-ads', label: 'Certificate in Digital Advertising & Campaign Planning', criteria: 'Individual course certificate' },
-  { value: 'wordpress-seo', label: 'Certificate in Website Development with Wordpress and SEO', criteria: 'Individual course certificate' },
-  { value: 'ux-ui', label: 'Certificate in UX/UI Design', criteria: 'Individual course certificate' },
-  { value: 'frontend', label: 'Certificate in Front-End Software Engineering', criteria: 'Individual course certificate' },
+//  { value: 'graphic-design', label: 'Certificate in Graphic Design', criteria: 'Individual course certificate' },
+//  { value: 'social-media', label: 'Certificate in Social Media Marketing & Advertising', criteria: 'Individual course certificate' },
+//  { value: 'digital-ads', label: 'Certificate in Digital Advertising & Campaign Planning', criteria: 'Individual course certificate' },
+//  { value: 'wordpress-seo', label: 'Certificate in Website Development with Wordpress and SEO', criteria: 'Individual course certificate' },
+//  { value: 'ux-ui', label: 'Certificate in UX/UI Design', criteria: 'Individual course certificate' },
+//  { value: 'frontend', label: 'Certificate in Front-End Software Engineering', criteria: 'Individual course certificate' },
 
   // Bundles
   { value: 'bundle-data-science', label: 'Certificate in Data Science', criteria: 'if you enrolled in both Data Science & Analytics and Machine Learning & AI Course' },
@@ -35,9 +35,9 @@ const certificateTitles = [
   { value: 'bundle-ai-eng', label: 'Certificate in AI Engineering', criteria: 'if you enrolled in both Machine Learning & AI and Cloud Computing Course' },
   { value: 'bundle-applied-ai-ml', label: 'Certificate in Applied AI & Machine Learning', criteria: 'if you enrolled in both Machine Learning & AI Course & Generative AI Course' },
   { value: 'bundle-applied-ai-eng', label: 'Certificate in Applied AI Engineering', criteria: 'if you enrolled in both Machine Learning & AI Course, Cloud Computing Course & Generative AI Course' },
-  { value: 'bundle-digital-mktg', label: 'Certificate in Digital Marketing', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress' },
-  { value: 'bundle-digital-mktg-data', label: 'Certificate in Digital Marketing & Data Analytics', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics' },
-  { value: 'bundle-software-product', label: 'Certificate in Software Product Design & Development', criteria: 'if you enrolled in both UX/UI Design & Front-End Software Engineering' },
+//  { value: 'bundle-digital-mktg', label: 'Certificate in Digital Marketing', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress' },
+//  { value: 'bundle-digital-mktg-data', label: 'Certificate in Digital Marketing & Data Analytics', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics' },
+ // { value: 'bundle-software-product', label: 'Certificate in Software Product Design & Development', criteria: 'if you enrolled in both UX/UI Design & Front-End Software Engineering' },
 
   // AI-Powered
   { value: 'ai-data-analytics', label: 'Certificate in AI-Powered Data Analytics', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering & Data Science & Analytics Course' },
@@ -46,15 +46,15 @@ const certificateTitles = [
   { value: 'ai-data-science', label: 'Certificate in AI-Powered Data Science', criteria: 'if you enrolled in both Data Science & Analytics, Machine Learning & AI & Generative AI & Advanced Prompt Engineering' },
   { value: 'ai-cyber-cloud', label: 'Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS Certified)', criteria: 'if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering' },
   { value: 'ai-data-eng', label: 'Certificate in AI-Powered Data Engineering', criteria: 'if you enrolled in both Data Analytics, Cloud Computing & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-graphic-design', label: 'Certificate in AI-Powered Graphic Design', criteria: 'if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-wordpress', label: 'Certificate in AI-Powered Website Development with Wordpress', criteria: 'if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-ux-ui', label: 'Certificate in AI-Powered UX/UI Design', criteria: 'if you enrolled in both UX/UI Design & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-frontend', label: 'Certificate in AI-Powered Front-End Software Engineering', criteria: 'if you enrolled in both Front-End Software Engineering & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-social-media', label: 'Certificate in AI-Powered Social Media Marketing & Advertising', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-digital-ads', label: 'Certificate in AI-Powered Digital Advertising & Campaign Planning', criteria: 'if you enrolled in both Digital Advertising & Campaign Planning & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-digital-mktg', label: 'Certificate in AI-Powered Digital Marketing', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress' },
-  { value: 'ai-digital-mktg-data', label: 'Certificate in AI-Powered Digital Marketing & Data Analytics', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics' },
-  { value: 'ai-software-product', label: 'Certificate in AI-Powered Software Product Design & Development', criteria: 'if you enrolled in both Generative AI, UX/UI Design & Front-End Software Engineering' },
+//  { value: 'ai-graphic-design', label: 'Certificate in AI-Powered Graphic Design', criteria: 'if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-wordpress', label: 'Certificate in AI-Powered Website Development with Wordpress', criteria: 'if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-ux-ui', label: 'Certificate in AI-Powered UX/UI Design', criteria: 'if you enrolled in both UX/UI Design & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-frontend', label: 'Certificate in AI-Powered Front-End Software Engineering', criteria: 'if you enrolled in both Front-End Software Engineering & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-social-media', label: 'Certificate in AI-Powered Social Media Marketing & Advertising', criteria: 'if you enrolled in both Social Media Marketing & Advertising & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-digital-ads', label: 'Certificate in AI-Powered Digital Advertising & Campaign Planning', criteria: 'if you enrolled in both Digital Advertising & Campaign Planning & Generative AI & Advanced Prompt Engineering' },
+//  { value: 'ai-digital-mktg', label: 'Certificate in AI-Powered Digital Marketing', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising & Campaign Planning or Graphic Design and/or Website Development with Wordpress' },
+//  { value: 'ai-digital-mktg-data', label: 'Certificate in AI-Powered Digital Marketing & Data Analytics', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering, Social Media Marketing & Advertising & Digital Advertising and Campaign Planning & Data Science & Analytics' },
+//  { value: 'ai-software-product', label: 'Certificate in AI-Powered Software Product Design & Development', criteria: 'if you enrolled in both Generative AI, UX/UI Design & Front-End Software Engineering' },
 ];
 
 const FORM_ENDPOINT = 'https://formdrop.clientra.tech/f/3smopezh';
@@ -213,7 +213,7 @@ export function CertificateForm() {
         {step === 2 && (
           <div className="space-y-5 flex flex-col animate-in fade-in slide-in-from-bottom-3 duration-300">
             <div>
-              <label className="block text-gray-700 mb-2 font-medium" style={{ fontSize: '14px' }}>Course(s) Enrolled In — May/June 2026 Cohort</label>
+              <label className="block text-gray-700 mb-2 font-medium" style={{ fontSize: '14px' }}>Course(s) Enrolled In — October 2026 Cohort</label>
               <div className="border border-gray-200 rounded-xl p-3 space-y-2">
                 {courses.map((course) => {
                   const isSelected = selectedCourses.includes(course);
@@ -273,7 +273,7 @@ export function CertificateForm() {
             </div>
 
             <p className="bg-pink-50 border border-pink-100 text-pink-700 rounded-lg px-4 py-3" style={{ fontSize: '13px', lineHeight: '1.5' }}>
-              🌟 <b>Founder's Reward:</b> Pay <b>₵70 per certificate</b> by <b>14th August, 2026</b> and enjoy a <b>₵30 discount</b> — first come, first served. After 14th August, the standard price of ₵100 applies (no discount).
+              🌟 <b>Founder's Reward:</b> Pay <b>₵70 per certificate</b> by <b>18th December, 2026</b> and enjoy a <b>₵30 discount</b> — first come, first served. After 18th December, the standard price of ₵100 applies (no discount).
             </p>
           </div>
         )}
@@ -343,7 +343,7 @@ export function CertificateForm() {
             </h3>
 
             <p className="text-gray-600 mb-5 text-center" style={{ fontSize: '15px', lineHeight: '1.6' }}>
-              To complete your application, pay a <b>₵70 deposit per certificate</b> using the link below by <b>14th August 2026</b> to lock in your <b>₵30 Founder's Reward discount</b> (first come, first served). The remaining balance is due one month before your course ends.
+              To complete your application, pay a <b>₵70 deposit per certificate</b> using the link below by <b>18th December 2026</b> to lock in your <b>₵30 Founder's Reward discount</b> (first come, first served). The remaining balance is due one month before your course ends.
             </p>
 
             <a
