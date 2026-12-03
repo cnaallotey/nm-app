@@ -35,7 +35,7 @@ Certificate in Data Science & Analytics
 
 Certificate in Machine Learning & AI
 
-Certificate in Cloud Computing (AWS)
+Certificate in Cloud Computing (AWS/Microsoft Azure)
 
 Certificate in Cybersecurity (CC-ComPTIA Security+)
 
@@ -96,7 +96,7 @@ Certificate in AI-Powered Cloud Computing
 Certificate in AI-Powered Data Science  
  (if you enrolled in both Data Science & Analytics, Machine Learning & AI & Generative AI & Advanced Prompt Engineering)
 
-Certificate in AI-Powered Cybersecurity  with Cloud Computing (AWS Certified)  
+Certificate in AI-Powered Cybersecurity  with Cloud Computing (AWS/Microsoft Azure Certified)  
  (if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering)
 
 Certificate in AI-Powered Data Engineering  

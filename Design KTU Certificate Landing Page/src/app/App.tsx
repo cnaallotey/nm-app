@@ -46,7 +46,7 @@ export default function App() {
           {[
             "Certificate in Data Science & Analytics",
             "Certificate in Machine Learning & AI",
-            "Certificate in Cloud Computing (AWS)",
+            "Certificate in Cloud Computing (AWS/Microsoft Azure)",
             "Certificate in Cybersecurity (CC-ComPTIA Security+)",
             "Certificate in Generative AI & Advanced Prompt Engineering",
             // "Certificate in Graphic Design",
@@ -125,7 +125,7 @@ export default function App() {
             { title: "Certificate in AI-Powered Cybersecurity", combo: "if you enrolled in both Generative AI & Advanced Prompt Engineering & Cybersecurity Course" },
             { title: "Certificate in AI-Powered Cloud Computing", combo: "if you enrolled in both Cloud Computing & Generative AI & Advanced Prompt Engineering" },
             { title: "Certificate in AI-Powered Data Science", combo: "if you enrolled in both Data Science & Analytics, Machine Learning & AI & Generative AI & Advanced Prompt Engineering" },
-            { title: "Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS Certified)", combo: "if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering" },
+            { title: "Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS/Microsoft Azure Certified)", combo: "if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering" },
             { title: "Certificate in AI-Powered Data Engineering", combo: "if you enrolled in both Data Analytics, Cloud Computing & Generative AI & Advanced Prompt Engineering" },
             // { title: "Certificate in AI-Powered Graphic Design", combo: "if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering" },
             // { title: "Certificate in AI-Powered Website Development with Wordpress", combo: "if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering" },

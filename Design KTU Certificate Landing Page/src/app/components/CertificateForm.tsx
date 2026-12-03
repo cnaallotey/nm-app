@@ -18,7 +18,7 @@ const certificateTitles = [
   // Individual
   { value: 'data-science', label: 'Certificate in Data Science & Analytics', criteria: 'Individual course certificate' },
   { value: 'ml-ai', label: 'Certificate in Machine Learning & AI', criteria: 'Individual course certificate' },
-  { value: 'cloud', label: 'Certificate in Cloud Computing (AWS)', criteria: 'Individual course certificate' },
+  { value: 'cloud', label: 'Certificate in Cloud Computing (AWS/Microsoft Azure)', criteria: 'Individual course certificate' },
   { value: 'cybersecurity', label: 'Certificate in Cybersecurity (CC-ComPTIA Security+)', criteria: 'Individual course certificate' },
   { value: 'gen-ai', label: 'Certificate in Generative AI & Advanced Prompt Engineering', criteria: 'Individual course certificate' },
 //  { value: 'graphic-design', label: 'Certificate in Graphic Design', criteria: 'Individual course certificate' },
@@ -44,7 +44,7 @@ const certificateTitles = [
   { value: 'ai-cyber', label: 'Certificate in AI-Powered Cybersecurity', criteria: 'if you enrolled in both Generative AI & Advanced Prompt Engineering & Cybersecurity Course' },
   { value: 'ai-cloud', label: 'Certificate in AI-Powered Cloud Computing', criteria: 'if you enrolled in both Cloud Computing & Generative AI & Advanced Prompt Engineering' },
   { value: 'ai-data-science', label: 'Certificate in AI-Powered Data Science', criteria: 'if you enrolled in both Data Science & Analytics, Machine Learning & AI & Generative AI & Advanced Prompt Engineering' },
-  { value: 'ai-cyber-cloud', label: 'Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS Certified)', criteria: 'if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering' },
+  { value: 'ai-cyber-cloud', label: 'Certificate in AI-Powered Cybersecurity with Cloud Computing (AWS/Microsoft Azure Certified)', criteria: 'if you enrolled in both cybersecurity, cloud computing & Generative AI & Advanced Prompt Engineering' },
   { value: 'ai-data-eng', label: 'Certificate in AI-Powered Data Engineering', criteria: 'if you enrolled in both Data Analytics, Cloud Computing & Generative AI & Advanced Prompt Engineering' },
 //  { value: 'ai-graphic-design', label: 'Certificate in AI-Powered Graphic Design', criteria: 'if you enrolled in both Graphic Design & Generative AI & Advanced Prompt Engineering' },
 //  { value: 'ai-wordpress', label: 'Certificate in AI-Powered Website Development with Wordpress', criteria: 'if you enrolled in both Website Development with Wordpress & Generative AI & Advanced Prompt Engineering' },
@@ -59,8 +59,9 @@ const certificateTitles = [
 
 const FORM_ENDPOINT = 'https://formdrop.clientra.tech/f/3smopezh';
 const PAYSTACK_URL = 'https://paystack.shop/pay/m26cert';
-const CONTACTS = ['0552133389', '0538415157', '0594606051', '0264861897', '0248113388'];
+const CONTACTS = ['0248113388', '0593106954', '0538415157', '0264861897'];
 
+// Call: 0248113388 - 0593106954 - 0538415157 - 0264861897
 export function CertificateForm() {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState({
