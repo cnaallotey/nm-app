@@ -58,7 +58,7 @@ const certificateTitles = [
 ];
 
 const FORM_ENDPOINT = 'https://formdrop.clientra.tech/f/3smopezh';
-const PAYSTACK_URL = 'https://paystack.shop/pay/m26cert';
+const PAYSTACK_URL = 'https://paystack.shop/pay/o26cert';
 const CONTACTS = ['0248113388', '0593106954', '0538415157', '0264861897'];
 
 // Call: 0248113388 - 0593106954 - 0538415157 - 0264861897
