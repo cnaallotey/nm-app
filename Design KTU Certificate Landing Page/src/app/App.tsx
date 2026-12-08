@@ -138,7 +138,12 @@ export default function App() {
             // { title: "Certificate in AI-Powered Software Product Design & Development", combo: "if you enrolled in both Generative AI, UX/UI Design & Front-End Software Engineering" }
           ].map(({ title, combo }, idx) => (
             <div key={idx} className="bg-white border border-gray-200 rounded-xl p-5 hover:bg-pink-50 transition-colors relative">
-              <span className="absolute top-3 right-3 text-pink-500" style={{ fontSize: '16px' }}>✦</span>
+              <span
+                className="inline-flex items-center gap-1 mb-3 px-2.5 py-1 rounded-full text-white uppercase"
+                style={{ fontSize: '10px', fontWeight: 700, letterSpacing: '0.08em', background: 'linear-gradient(135deg, #db2777, #9d174d)' }}
+              >
+                ✦ Premium
+              </span>
               <div className="flex items-start gap-3">
                 <div className="flex-shrink-0 w-6 h-6 text-pink-600">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
